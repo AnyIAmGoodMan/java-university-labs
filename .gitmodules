@@ -1,15 +1,1 @@
-[submodule "labs/Java-PokemonLab"]
-	path = labs/Java-PokemonLab
-	url = https://github.com/AnyIAmGoodMan/PokeponLab
-[submodule "labs/Java-TerrariaLab"]
-	path = labs/Java-TerrariaLab
-	url = https://github.com/AnyIAmGoodMan/TerrariaLab
-[submodule "labs/Java-ConsoleAppLab"]
-	path = labs/Java-ConsoleAppLab
-	url = https://github.com/AnyIAmGoodMan/Java-5lab
-[submodule "labs/Java-ConsoleAppServerLab"]
-	path = labs/Java-ConsoleAppServerLab
-	url = https://github.com/AnyIAmGoodMan/Java-6lab
-[submodule "labs/Java-ConsoleAppServerDatabaseLab"]
-	path = labs/Java-ConsoleAppServerDatabaseLab
-	url = https://github.com/AnyIAmGoodMan/Java-7lab
+
